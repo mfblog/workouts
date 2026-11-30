@@ -3822,5 +3822,37 @@
 "elevation_gain": 0.0,
 "source": "",
 "streak": 4
+},
+{
+"run_id": 1796009113000,
+"name": "\u529b\u91cf\u8bad\u7ec3",
+"distance": 0.0,
+"moving_time": "0:16:28.639000",
+"type": "WeightTraining",
+"start_date": "2026-11-30 03:25:13",
+"start_date_local": "2026-11-30 11:25:13",
+"location_country": "",
+"summary_polyline": "",
+"average_heartrate": 115.0,
+"average_speed": 0.0,
+"elevation_gain": 0.0,
+"source": "",
+"streak": 1
+},
+{
+"run_id": 1796010130000,
+"name": "\u8dd1\u6b65\u673a",
+"distance": 3199.04,
+"moving_time": "0:28:12.939000",
+"type": "Run",
+"start_date": "2026-11-30 03:42:10",
+"start_date_local": "2026-11-30 11:42:10",
+"location_country": "",
+"summary_polyline": "",
+"average_heartrate": 150.0,
+"average_speed": 1.89,
+"elevation_gain": 0.0,
+"source": "",
+"streak": 1
 }
 ]
