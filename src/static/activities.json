@@ -3902,5 +3902,21 @@
 "elevation_gain": 0.0,
 "source": "",
 "streak": 4
+},
+{
+"run_id": 1796354931000,
+"name": "\u8dd1\u6b65\u673a",
+"distance": 3380.06,
+"moving_time": "0:31:49.019000",
+"type": "Run",
+"start_date": "2026-12-04 03:28:51",
+"start_date_local": "2026-12-04 11:28:51",
+"location_country": "",
+"summary_polyline": "",
+"average_heartrate": 137.0,
+"average_speed": 1.771,
+"elevation_gain": 0.0,
+"source": "",
+"streak": 5
 }
 ]
